@@ -5,6 +5,8 @@ SPDX-License-Identifier: Apache-2.0 -->
 
 English · [Español](https://github.com/CarlosUrteaga/vogtcon/blob/main/README.es.md)
 
+[![IEEE Xplore | CLEI 2026](https://img.shields.io/badge/IEEE%20Xplore-CLEI%202026-00629B)](https://ieeexplore.ieee.org/document/11809295/)
+
 Vogtcon is an experimental Python library that checks an agent’s proposed tool calls against a YAML contract. For example, an agent can ask to send a sensitive notification, but the application decides whether approval has been granted. Vogtcon evaluates the rules before calling the tool. Its default evaluator is deterministic and works independently of the agent framework.
 
 ## Installation
@@ -179,3 +181,20 @@ Automated tests use scripted models, and the package provides neither a distribu
 ## License
 
 [Apache License 2.0](https://github.com/CarlosUrteaga/vogtcon/blob/main/LICENSE)
+
+## Citation
+
+If you use Vogtcon in your research, please cite the paper below.
+
+J. C. Urteaga-Reyesvera, “Agent Contracts and Governors: A Runtime Governance Framework for Tool-Using LLM Agents,” in *2026 LII Latin American Computer Conference (CLEI)*, 2026, pp. 1–10. [DOI: 10.1109/CLEI71791.2026.11809295](https://doi.org/10.1109/CLEI71791.2026.11809295)
+
+```bibtex
+@inproceedings{urteaga2026agentcontracts,
+  author    = {Urteaga-Reyesvera, J. Carlos},
+  title     = {Agent Contracts and Governors: A Runtime Governance Framework for Tool-Using {LLM} Agents},
+  booktitle = {2026 LII Latin American Computer Conference ({CLEI})},
+  year      = {2026},
+  pages     = {1--10},
+  doi       = {10.1109/CLEI71791.2026.11809295}
+}
+```
